@@ -1,0 +1,31 @@
+order_id,customer_name,customer_email,product,category,quantity,unit_price,order_date,region,salesperson,status
+1001,Arjun Sharma,arjun@gmail.com,Laptop,Electronics,2,55000,2024-01-05,North,Ravi Kumar,Completed
+1002,Priya Patel,priya@yahoo.com,Mobile Phone,Electronics,1,22000,2024-01-07,West,Sneha Singh,Completed
+1003,Rohan Mehta,rohan@gmail.com,Office Chair,Furniture,3,8500,2024-01-10,South,Amit Verma,Completed
+1004,Ananya Rao,ananya@gmail.com,Desk,Furniture,1,15000,2024-01-12,East,Pooja Das,Cancelled
+1005,Vikram Nair,vikram@gmail.com,Headphones,Electronics,5,3500,2024-01-15,North,Ravi Kumar,Completed
+1006,Kavya Reddy,kavya@yahoo.com,Laptop,Electronics,1,60000,2024-01-18,West,Sneha Singh,Completed
+1007,Siddharth Joshi,sid@gmail.com,Keyboard,Electronics,2,1800,2024-01-20,South,Amit Verma,Pending
+1008,Meera Iyer,meera@gmail.com,Monitor,Electronics,3,18000,2024-01-22,North,Ravi Kumar,Completed
+1009,Kiran Bhat,kiran@gmail.com,Bookshelf,Furniture,2,6000,2024-02-01,East,Pooja Das,Completed
+1010,Divya Kulkarni,divya@gmail.com,Mobile Phone,Electronics,2,25000,2024-02-05,West,Sneha Singh,Completed
+1011,Rahul Gupta,rahul@gmail.com,Laptop,Electronics,1,52000,2024-02-08,South,Amit Verma,Completed
+1012,Swati Mishra,swati@yahoo.com,Table,Furniture,1,12000,2024-02-10,North,Ravi Kumar,Cancelled
+1013,Nikhil Chopra,nikhil@gmail.com,Tablet,Electronics,3,15000,2024-02-14,East,Pooja Das,Completed
+1014,Aisha Khan,aisha@gmail.com,Headphones,Electronics,1,4200,2024-02-18,West,Sneha Singh,Completed
+1015,Deepak Singh,deepak@gmail.com,Office Chair,Furniture,5,9000,2024-02-20,South,Amit Verma,Completed
+1016,Priyanka Sharma,pri@gmail.com,Laptop,Electronics,2,58000,2024-03-01,North,Ravi Kumar,Completed
+1017,Suresh Kumar,suresh@gmail.com,Mobile Phone,Electronics,4,20000,2024-03-05,East,Pooja Das,Completed
+1018,Lakshmi Pillai,lak@gmail.com,Monitor,Electronics,2,16000,2024-03-09,West,Sneha Singh,Pending
+1019,Manish Tiwari,manish@gmail.com,Desk,Furniture,3,14000,2024-03-12,South,Amit Verma,Completed
+1020,Ritu Agarwal,ritu@gmail.com,Keyboard,Electronics,6,2000,2024-03-16,North,Ravi Kumar,Completed
+1021,Harsh Pandey,harsh@gmail.com,Laptop,Electronics,1,61000,2024-03-20,West,Sneha Singh,Completed
+1022,Nisha Verma,nisha@gmail.com,Bookshelf,Furniture,4,5500,2024-03-23,East,Pooja Das,Completed
+1023,Ajay Bhatt,ajay@gmail.com,Tablet,Electronics,2,17000,2024-04-01,South,Amit Verma,Completed
+1024,Shruti Dewan,shruti@gmail.com,Headphones,Electronics,3,3800,2024-04-05,North,Ravi Kumar,Cancelled
+1025,Aman Saxena,aman@gmail.com,Mobile Phone,Electronics,1,23500,2024-04-09,West,Sneha Singh,Completed
+1026,,invalid-email,Laptop,Electronics,-1,55000,2024-04-12,North,Ravi Kumar,Completed
+1027,Pooja Negi,pooja@gmail.com,Monitor,Electronics,2,,2024-04-15,East,Pooja Das,Completed
+1028,Vishal Yadav,vishal@gmail.com,Office Chair,Furniture,3,9500,2024-04-18,South,Amit Verma,Completed
+1029,Tejal Shah,tejal@gmail.com,Tablet,Electronics,1,18500,2024-04-22,West,Sneha Singh,Completed
+1030,Arun Pillai,arun@gmail.com,Laptop,Electronics,2,57000,2024-04-25,North,Ravi Kumar,Completed
